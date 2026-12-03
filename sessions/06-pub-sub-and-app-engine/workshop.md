@@ -44,13 +44,13 @@ Read the plan. It creates:
 
 Open **Pub/Sub** in the console and find the topic and its three subscriptions. Every subscription gets its own copy of every message.
 
-## 3. Finish and deploy the webhook (15 min)
+## 3. Finish and deploy the webhook (20 min)
 
 Read `app/main.py`. It accepts one event per `POST /events`, checks the required fields, and publishes the event with the shipment ID as its **ordering key**, so each shipment's events arrive in order.
 
 **Your turn:** ocean events belong on Kafka, not here. Finish the `TODO` so that an event whose `mode` isn't `AIR` gets a `400` with a clear error.
 
-Then deploy it. The first deploy takes a few minutes, and sometimes fails with `an internal error has occurred`: run `gcloud app deploy --quiet` again.
+Then deploy it. The first deploy takes a few minutes. It sometimes fails with `an internal error has occurred`, and it can wait up to about 8 minutes before it does. Leave it running until it finishes or fails, then run `gcloud app deploy --quiet` again. The second deploy usually takes about a minute.
 
 ```bash
 cd app
