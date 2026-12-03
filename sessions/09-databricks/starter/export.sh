@@ -8,8 +8,15 @@ PROJECT_ID=$(gcloud config get-value project 2>/dev/null)
 OUT=~/session-09
 mkdir -p "$OUT"
 
-echo "Joining the raw archive into one file..."
-gcloud storage cat "gs://$PROJECT_ID-raw/events/*" | gzip > "$OUT/events.jsonl.gz"
+# Copy the archive down first: cp fetches many files at once, which is far
+# faster than cat, which reads one file at a time.
+echo "Copying the raw archive (a few minutes for a week of files)..."
+rm -rf "$OUT/raw" && mkdir -p "$OUT/raw"
+gcloud storage cp -q "gs://$PROJECT_ID-raw/events/*" "$OUT/raw/"
+
+echo "Joining it into one file..."
+find "$OUT/raw" -type f -print0 | xargs -0 cat | gzip > "$OUT/events.jsonl.gz"
+rm -rf "$OUT/raw"
 
 for table in carrier_reliability_batch carrier_reliability_stream; do
   bq query --use_legacy_sql=false --location=europe-west3 --format=csv --max_rows=100000 \

@@ -16,7 +16,7 @@ cd sessions/09-databricks/starter
 ./export.sh
 ```
 
-It joins your whole raw archive into one compressed file and saves yesterday's two tables as CSV, all in `~/session-09`. Then download the three files to your laptop:
+It copies your whole raw archive down, joins it into one compressed file (a few minutes for a week of files), and saves yesterday's two tables as CSV, all in `~/session-09`. Then download the three files to your laptop:
 
 ```bash
 cloudshell download ~/session-09/events.jsonl.gz
@@ -118,4 +118,5 @@ All three should be empty.
 - **The volume path doesn't exist:** the catalog may not be called `workspace` in your account. Open **Catalog**, find the volume, and copy its path from the volume's page into `VOLUME`.
 - **`QUALIFY` gives a syntax error:** it goes after `WHERE`, at the very end of the query.
 - **`toPandas()` is slow:** it pulls every shipment onto one machine. That's fine for a few thousand rows; it's also why the cell keeps one row per shipment, not per event.
+- **MLflow fails with `spark.mlflow.modelRegistryUri is not available`:** the training cell needs `mlflow.set_registry_uri("databricks-uc")` before `autolog()`. Pull the latest starter, or add that line yourself.
 - **MLflow says no experiment:** run the training cell again. The first run creates the notebook's experiment.
