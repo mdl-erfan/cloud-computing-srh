@@ -28,7 +28,7 @@ I would keep the batch path for the reliability table.
 - Greenleaf needs this analysis daily, not live.
 - The raw archive keeps every message as it came, so the table can be rebuilt after a fix. The Kafka log here only keeps 30 days.
 - The problem showed up as a visible empty row. In the replay it was silent.
-- No streaming job or Kafka cluster is needed for this table.
+- Computing the table needs only the archive. Here the live pipeline still writes that archive, so it is not free of streaming.
 
 What I give up: the logic for reading events now exists twice (pipeline and batch), and this batch run was slower than the replay.
 
