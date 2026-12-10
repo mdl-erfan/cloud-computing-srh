@@ -100,17 +100,17 @@ resource "google_bigquery_table" "schedules" {
   deletion_protection = false
 
   schema = jsonencode([
-    { name = "schedule_id",        type = "STRING", mode = "REQUIRED" },
-    { name = "mode",               type = "STRING" },
-    { name = "carrier_code",       type = "STRING" },
-    { name = "origin",             type = "STRING" },
-    { name = "destination",        type = "STRING" },
-    { name = "trade_lane",         type = "STRING" },
-    { name = "vessel_or_flight",   type = "STRING" },
-    { name = "planned_departure",  type = "DATETIME" },
-    { name = "planned_arrival",    type = "DATETIME" },
-    { name = "actual_departure",   type = "DATETIME" },
-    { name = "actual_arrival",     type = "DATETIME" },
+    { name = "schedule_id", type = "STRING", mode = "REQUIRED" },
+    { name = "mode", type = "STRING" },
+    { name = "carrier_code", type = "STRING" },
+    { name = "origin", type = "STRING" },
+    { name = "destination", type = "STRING" },
+    { name = "trade_lane", type = "STRING" },
+    { name = "vessel_or_flight", type = "STRING" },
+    { name = "planned_departure", type = "DATETIME" },
+    { name = "planned_arrival", type = "DATETIME" },
+    { name = "actual_departure", type = "DATETIME" },
+    { name = "actual_arrival", type = "DATETIME" },
   ])
 
   time_partitioning {
