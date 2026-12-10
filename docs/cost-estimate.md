@@ -8,7 +8,7 @@ From **Billing → Reports**: project `srhuni`, 16 November to 10 December 2026,
 
 | Service | Usage cost | Paid after free tier | What it was |
 |---|---|---|---|
-| Compute Engine | €31.09 | €31.09 | VMs: the GKE node (europe-west3) and `my-vm`, a personal VM that is not part of the platform (us-central1). Platform share (europe-west3): €X.XX |
+| Compute Engine | €31.09 | €31.09 | VMs: the GKE node (europe-west3) and `my-vm`, a personal VM that is not part of the platform (us-central1). Platform share not split out; most is the GKE node |
 | Kubernetes Engine | €36.35 | €0.00 | GKE cluster management fee, covered by the free tier (one zonal cluster per billing account) |
 | Networking | €5.09 | €0.00 | Load balancing and egress, covered |
 | Dataflow | €0.14 | €0.14 | The streaming job, run only during sessions 7 and 8 |
