@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars and fill in. terraform.tfvars is in .gitignore:
+# your email stays out of your repo.
+project_id          = "your-project-id"
+alert_email         = "you@example.com"
+alert_after_minutes = 0 # TODO: below your launch customer's freshness target
+billing_account     = "01A2B3-C4D5E6-F7G8H9"
+monthly_budget      = 0 # TODO: your launch customer's budget, in dollars
