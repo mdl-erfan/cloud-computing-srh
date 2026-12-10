@@ -35,3 +35,7 @@ Sessions run 16:30–19:00 in seminar room 1.4.
 - `project/` — brief, report template, marking criteria
 - `architecture/` — reference architecture
 - `event-generator/` — the shipment event generator used from session 2
+
+## Monitoring: how I hear the platform has stopped being fresh
+
+**Freshness alert:** Cloud Monitoring emails me when the oldest unread event in `air-events-dataflow` is older than **1 minute** (Greenleaf's freshness target is 60 seconds; 1 minute is the shortest Pub/Sub reports). A **$30 monthly budget** emails at 50%, 90% and when spend is forecast to pass it. Both are defined in `sessions/10-production-readiness-and-project-lab/starter/main.tf`.
