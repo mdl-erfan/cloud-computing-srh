@@ -6,7 +6,7 @@ Accepted
 Date: 2026-12-11
 
 ## Context
-Shipper: Greenleaf Foods (SHP04), now the first of 25 shippers on one platform. Budget: $30 per month is now the **average per shipper**. Freshness (60 seconds) and reliability (65% on time on every lane) stay as they are.
+Shipper: Greenleaf Foods (SHP04), now the first of 25 shippers on one platform. Budget: Greenleaf's launch budget is $100 per month; for the redesign, the average the platform may cost **per shipper is half that, $50**, so **$1,250 a month** for all 25 (shared parts counted once). Freshness (60 seconds) and reliability (65% on time on every lane) stay as they are.
 
 The evolution brief asks for three things that pull in different directions:
 - **Each shipper sees only its own data,** in every table, dashboard and API.

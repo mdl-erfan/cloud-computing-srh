@@ -24,6 +24,6 @@ Run over the last 60 minutes, so it covers both generator runs and one test even
 ## Pub/Sub or Kafka for air events?
 
 Greenleaf Foods (SHP04) ships by ocean only, so this applies if it starts shipping by air. I would keep Pub/Sub.
-Cost and effort: there are no brokers or cluster to run, and charges follow the small volume, which suits a $30 monthly budget (ADR 001).
+Cost and effort: there are no brokers or cluster to run, and charges follow the small volume, which suits a $100 monthly budget (ADR 001).
 Ordering: an ordering key per shipment keeps each shipment's events in order, which is all the ops view needs.
 Replay: seek works only within retention that was set up beforehand (7 days here), so older history has to come from stored copies, not from Pub/Sub.

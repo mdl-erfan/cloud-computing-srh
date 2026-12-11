@@ -1,6 +1,6 @@
 # Cost estimate
 
-Launch customer: Greenleaf Foods, SHP04 (budget $30 per month)
+Launch customer: Greenleaf Foods, SHP04 (budget $100 per month; raised from $30 on 11 December)
 
 ## What you've spent so far
 
@@ -38,6 +38,6 @@ The platform as built in the workshops, running all 730 hours. Rough on-demand p
 
 ## Against the budget
 
-- **Over by about $210 a month, roughly eight times Greenleaf's $30.** The budget alert agrees: Google forecast "100% of budget expected to be reached" on spend so far.
+- **Over by about $140 a month, roughly 2.4 times Greenleaf's $100.** The always-on GKE node alone (about $115) is over the budget. One always-on Dataflow worker (about $65 to $120, depending on size) would now fit, but not together with Kafka on GKE.
 - **The most expensive parts are the two always-on machines:** the GKE node that runs Kafka, and the Dataflow worker. They give Greenleaf a live view within 60 seconds and a log it can replay.
 - **What I'd change first** (as in ADR 001, lean Lambda): Greenleaf is ocean-only and its carrier scorecard only needs daily data. Send live events Pub/Sub → BigQuery subscription (no Kafka, no Dataflow), and build the scorecard with a BigQuery scheduled query instead of Dataproc. That costs a few dollars a month. **What Greenleaf loses:** in-stream cleaning and windowing (cleaning moves into SQL views, such as the schema_version 2 mapping from session 9), and Kafka's 30-day replay (the raw archive in Cloud Storage becomes the only way to rebuild).
