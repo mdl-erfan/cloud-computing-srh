@@ -1,6 +1,6 @@
 # Week 3: one table, three platforms
 
-Launch customer: Greenleaf Foods (SHP04). Targets: freshness 60 seconds, 65% on time on every lane, $30 a month.
+Launch customer: Greenleaf Foods (SHP04). Targets: freshness 60 seconds, 65% on time on every lane, $100 a month (raised from $30 on 11 December).
 
 ## Both versions work
 
@@ -39,6 +39,6 @@ Lane alone barely beats the baseline. Adding the carrier lifts accuracy by 13 po
 
 **Where a lakehouse fits:** keeping the raw archive as open-format tables with a history, refining it in stages, undoing mistakes with time travel, and training models next to the data. The bronze/silver/gold split is also where the schema_version 2 fix belongs: once, in silver, rather than in each path.
 
-**Where it doesn't:** Greenleaf is small (a few thousand events a week) with a $30 budget. BigQuery is already the serving layer for both paths, needs no cluster, and the ops view and carrier scorecard are plain SQL. A second platform means a second bill, a second place to manage access and a copy of the data to keep in sync.
+**Where it doesn't:** Greenleaf is small (a few thousand events a week) with a $100 budget. BigQuery is already the serving layer for both paths, needs no cluster, and the ops view and carrier scorecard are plain SQL. A second platform means a second bill, a second place to manage access and a copy of the data to keep in sync.
 
 **My choice:** stay on BigQuery for Greenleaf, as in ADR 001, but adopt the lakehouse ideas there: a raw table that is never changed, a cleaned silver view that handles both schema versions and duplicates, and gold tables built from it. Revisit Databricks if Greenleaf wants machine learning as a product, such as delay predictions at booking.
