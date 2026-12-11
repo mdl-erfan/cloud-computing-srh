@@ -18,7 +18,7 @@ Over the next six months the company onboards 24 more shippers, so the platform 
 
 The company now prices the platform per shipper, so it needs to know what each one costs to serve.
 
-- **Your budget changes meaning.** Your launch customer's budget is now the average the platform may cost **per shipper**, across all 25. Shared parts are split between them.
+- **Your budget changes meaning.** One platform serving many shippers should make each one cheaper to serve. So the average the platform may cost **per shipper**, across all 25, is **half your launch customer's budget**. Shared parts are split between them.
 - **Show the cost of one more shipper:** what the 26th adds to the monthly bill.
 
 ### 3. Staying up
@@ -102,7 +102,7 @@ Helix is audited under pharmaceutical rules (GDP). **Keep every event, and every
 
 ## What you hand in
 
-As in [project/marking.md](../../project/marking.md), in your fork, by Sunday 13 December:
+As in [project/marking.md](../../project/marking.md), in your fork, by Sunday 20 December:
 
 - an updated architecture diagram;
 - an ADR for each major change;

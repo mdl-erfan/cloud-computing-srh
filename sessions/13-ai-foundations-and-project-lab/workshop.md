@@ -1,4 +1,4 @@
-# Workshop: Recap and AI foundations
+# Workshop: AI foundations and project lab
 
 ## Core task
 TODO

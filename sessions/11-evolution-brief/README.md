@@ -8,7 +8,7 @@ By the end of this session you can:
 - Record your biggest change as an ADR, with its cost per shipper.
 - Outline how you'd move from today's platform to the new one without losing data.
 
-Tomorrow's redesign lab finishes it. Everything is due on Sunday 13 December.
+Tomorrow's redesign lab finishes it. Everything is due on Sunday 20 December, after the architecture board.
 
 ## Materials
 - [The evolution brief](brief.md)

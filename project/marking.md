@@ -54,6 +54,8 @@ I score each criterion on four levels: missing, partial, solid and excellent. Pe
 | Presentation | 10 min | Your platform: what you built for your launch customer, why, and how it meets their targets for freshness, reliability and budget. Then your redesign: your updated diagram and what changed. |
 | Questions | 5 min | The six questions below, then follow-ups. |
 
+The board comes before the hand-in. Present your redesign as a proposal, then use the questions and feedback to finish your report, due Sunday 20 December.
+
 Present in whatever format you like: slides, a document or your diagrams. A live demo is optional. If you include one, wake your cluster and start your producers before the board starts (a GKE node takes about 10 minutes to wake), and have screenshots ready in case the network fails.
 
 ### Who scores

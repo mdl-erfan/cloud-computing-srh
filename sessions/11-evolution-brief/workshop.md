@@ -52,7 +52,7 @@ Add a section to `docs/cost-estimate.md` from session 10:
 | **Total** | | | |
 
 - **Shared** parts, such as a cluster or a pipeline, are split 25 ways. **Per-shipper** parts, such as storage and queries, grow with each one.
-- Compare the per-shipper total with your launch customer's budget, which is now the average per shipper.
+- Compare the per-shipper total with half your launch customer's budget: that's now the average per shipper.
 - Then cost the 26th shipper: only what it adds.
 
 ## 6. A first migration plan (15 min)

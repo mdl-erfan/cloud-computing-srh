@@ -50,7 +50,7 @@ Accepted
 Date: 2026-11-18
 
 ## Context
-Shipper: Greenleaf Foods (budget $30 per month). The generator writes one CSV per
+Shipper: Greenleaf Foods (budget $100 per month). The generator writes one CSV per
 day per dataset into the raw bucket. Analysts query the raw files directly from
 BigQuery as external tables, and every query scans whole files.
 

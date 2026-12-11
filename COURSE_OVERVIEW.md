@@ -54,7 +54,7 @@ Each workshop has a **core task** most people finish in class, a **stretch task*
 | 2 (23–25 Nov) | Docker, Kubernetes and Kafka |
 | 3 (30 Nov–4 Dec) | Streaming with Pub/Sub and Dataflow, Spark on Dataproc, Databricks |
 | 4 (9–11 Dec) | Production readiness and project lab, the evolution brief, the redesign lab |
-| 5 (14–18 Dec) | The architecture board, then recap and AI foundations |
+| 5 (14–18 Dec) | AI foundations and project lab, then the architecture board |
 
 Session-by-session dates and materials are in the [README](README.md). Week 3 has four sessions, so plan your time.
 
@@ -64,11 +64,11 @@ The project is individual: you each build your own platform in your own Google C
 
 The project grows out of the workshops. Each session adds a layer. By the end of week 3 you have built both a Lambda and a Kappa version of your platform, and by the end of week 4 a deployed platform. Along the way, expect a few real-world surprises.
 
-In week 4 you receive the **evolution brief**: a new business challenge your platform has to meet. You redesign your platform for it before the architecture board at the start of week 5.
+In week 4 you receive the **evolution brief**: a new business challenge your platform has to meet. You propose your redesign at the architecture board in week 5, then use the board's questions and feedback to finish your report.
 
 ### What you hand in
 
-Everything goes in your fork of this repo, due **Sunday 13 December**:
+Everything goes in your fork of this repo, due **Sunday 20 December**, after the board:
 
 - **A README** that explains your platform and lets someone else run it.
 - **Your code and Terraform.**
@@ -78,7 +78,7 @@ Everything goes in your fork of this repo, due **Sunday 13 December**:
 
 ### The architecture board
 
-Each of you gets 15 minutes: a 10-minute presentation of your platform and your redesign, in whatever format you like (a live demo is optional), then 5 minutes of questions. Students present grouped by launch customer, shippers 1 to 3 on 14 December, 4 to 6 on 16 December, and 7 at the start of 18 December, so the three designs for each customer come back to back. Your board is the other two students with your launch customer, plus me. They already know the customer, so no time goes on context: they ask the questions, and they score you alongside me. Their scores count for 20% of your board mark. The questions and how scoring works are in [project/marking.md](project/marking.md).
+Each of you gets 15 minutes: a 10-minute presentation of your platform and your redesign proposal, in whatever format you like (a live demo is optional), then 5 minutes of questions. Students present grouped by launch customer, shippers 1 to 3 on 16 December and 4 to 7 on 18 December, so the three designs for each customer come back to back. Your board is the other two students with your launch customer, plus me. They already know the customer, so no time goes on context: they ask the questions, and they score you alongside me. Their scores count for 20% of your board mark. The questions and how scoring works are in [project/marking.md](project/marking.md).
 
 ## Assessment
 

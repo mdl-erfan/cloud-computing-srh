@@ -26,7 +26,7 @@ Sells outdoor gear and ships seasonal stock by sea; every dollar saved on freigh
 |---|---|
 | Freshness | 15 minutes |
 | Reliability | 55% on time on every lane |
-| Budget | $20 per month |
+| Budget | $40 per month |
 
 ## SHP02 · Nordic Home
 
@@ -40,7 +40,7 @@ A furniture chain whose new store openings are planned around container arrivals
 |---|---|
 | Freshness | 1 hour |
 | Reliability | 75% on time on every lane |
-| Budget | $45 per month |
+| Budget | $90 per month |
 
 ## SHP03 · Brightwave Electronics
 
@@ -54,7 +54,7 @@ Flies new devices to market for launch days that were announced months ago; miss
 |---|---|
 | Freshness | 5 minutes |
 | Reliability | 98% on time on every lane |
-| Budget | $35 per month |
+| Budget | $120 per month |
 
 ## SHP04 · Greenleaf Foods
 
@@ -68,7 +68,7 @@ Imports and exports packaged food with a limited shelf life, so warehouse teams 
 |---|---|
 | Freshness | 60 seconds |
 | Reliability | 65% on time on every lane |
-| Budget | $30 per month |
+| Budget | $100 per month |
 
 ## SHP05 · Vertex Auto Parts
 
@@ -84,7 +84,7 @@ Supplies car factories that run just in time: parts go by sea, and by air when a
 |---|---|
 | Freshness | 2 minutes |
 | Reliability | 65% on time on every ocean lane, 95% on every air lane |
-| Budget | $50 per month |
+| Budget | $150 per month |
 
 ## SHP06 · Coastline Fashion
 
@@ -100,7 +100,7 @@ A fashion brand that ships most stock by sea and flies only the pieces that are 
 |---|---|
 | Freshness | 30 minutes |
 | Reliability | 60% on time on every ocean lane, 90% on every air lane |
-| Budget | $25 per month |
+| Budget | $60 per month |
 
 ## SHP07 · Helix Pharma
 
@@ -114,4 +114,4 @@ Flies temperature-controlled medicines to hospitals and distributors; every dela
 |---|---|
 | Freshness | 60 seconds |
 | Reliability | 99% on time on every lane |
-| Budget | $60 per month |
+| Budget | $200 per month |
