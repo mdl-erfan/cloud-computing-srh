@@ -13,8 +13,6 @@ Greenleaf imports and exports packaged food with a short shelf life, by ocean on
 
 ## Architecture
 
-![Greenleaf platform](docs/architecture/greenleaf-platform.md)
-
 [Today's platform](docs/architecture/greenleaf-platform.md) · [Redesign for 25 shippers (v2)](docs/architecture/v2.md)
 
 - **Live path (speed layer):** shipment events → Pub/Sub → BigQuery subscription → live table → ops view. No Kafka or Dataflow ([ADR 001](docs/adr/001-processing-pattern.md)).
