@@ -4,8 +4,10 @@ locals {
     session = "10"
   }
 
-  # The subscription your Dataflow pipeline reads air events from (session 7).
-  subscription = "air-events-dataflow"
+  # The subscription that writes air events into BigQuery (session 6). Greenleaf's
+  # design has no Dataflow (ADR 001), so this is the path that keeps the ops view
+  # fresh. If BigQuery writes fail, messages pile up here and the alert fires.
+  subscription = "air-events-to-bigquery"
 }
 
 data "google_project" "this" {}
@@ -63,9 +65,10 @@ resource "google_monitoring_alert_policy" "air_backlog" {
   documentation {
     mime_type = "text/markdown"
     content   = <<-EOT
-      Air events are arriving but nothing is reading them, so the ops view is going stale.
-      1. Is the Dataflow job running? `gcloud dataflow jobs list --region ${var.region} --status=active`
-      2. If it is, open it in the console and look at its logs and its system lag.
+      Air events are arriving but are not reaching BigQuery, so the ops view is going stale.
+      1. Is the subscription still attached? `gcloud pubsub subscriptions describe ${local.subscription}`
+      2. Look for write errors (schema mismatch, permissions) in the subscription's metrics and in the dead-letter topic.
+      3. After fixing, check `freight.air_events_raw` for the newest `publish_time`.
     EOT
   }
 
